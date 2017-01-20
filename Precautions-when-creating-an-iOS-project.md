@@ -1,0 +1,2 @@
+- Be sure to write LaunchScreen.storyboard. This allows you to use the actual screen resolution.
+- Modified to use [[UIScreen mainScreen] scale] in entry_ios.mm. Be careful when merging with the original repo.
